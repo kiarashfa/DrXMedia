@@ -1,0 +1,10 @@
+# --- data-archive ---
+x-archive/
+# --- local-only (agent docs, helper scripts) ---
+CLAUDE.md
+tools-local/
+# --- stills pipeline (local) ---
+incoming/
+encoded/
+stills-review.md
+stills-overrides.json
